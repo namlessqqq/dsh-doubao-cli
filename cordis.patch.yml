@@ -1,0 +1,4 @@
+# Install dsh-doubao-cli as a profile layer.
+- insert:
+    - id: doubao-cli
+      name: dsh-doubao-cli

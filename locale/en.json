@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Doubao CLI",
+    "description": "Let DSH drive the local Doubao desktop client via GUI automation: send a task, wait for the reply, read it back. For DSH 0.3.0-rc.2 (Windows)."
+  }
+}

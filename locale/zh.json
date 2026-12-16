@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "豆包 CLI",
+    "description": "让 DSH 通过桌面自动操作本机豆包客户端：发任务、等回复、把回复读回来。适用于 DSH 0.3.0-rc.2（Windows）。"
+  }
+}

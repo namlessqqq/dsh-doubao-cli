@@ -1,0 +1,54 @@
+{
+  "name": "dsh-doubao-cli",
+  "version": "0.2.0",
+  "description": "DeepSeek Harness plugin (DSH 0.3.0-rc.2) that drives the local Doubao desktop client on Windows: send a task, wait for the reply, read it back. GUI automation via PowerShell 7; bundles doubao.ps1.",
+  "type": "module",
+  "main": "lib/index.js",
+  "module": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "lib",
+    "scripts",
+    "locale",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "os": [
+    "win32"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/namlessqqq/dsh-doubao-cli.git"
+  },
+  "homepage": "https://github.com/namlessqqq/dsh-doubao-cli#readme",
+  "bugs": {
+    "url": "https://github.com/namlessqqq/dsh-doubao-cli/issues"
+  },
+  "engines": {
+    "node": ">=20",
+    "dsh": "^0.3.0-rc.2"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-tools": "^0.3.0-rc.2"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "plugin",
+    "doubao",
+    "doubao-cli",
+    "gui-automation"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
